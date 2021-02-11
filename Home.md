@@ -64,10 +64,10 @@
 
 # Known Issue
 
-- Failed to boot the kernel with the following message.
+- Linux kernel can be booted, but boot sequence is stopped after the following message.
     
     ~~~
-    L2CACHE: DataFail @ 0x00000000.0801D180
+    [  OK  ] Reached target Basic System.
     ~~~
 
 # Reference 
