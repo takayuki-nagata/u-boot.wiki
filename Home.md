@@ -64,7 +64,7 @@
 
 # Known Issue
 
-- Linux kernel can be booted, but boot sequence is stopped after the following message due to mmc0.
+- Linux kernel can be booted, but boot sequence is stopped after the following message due to mmc0 detection on fedora.
     
     ~~~
     [  OK  ] Reached target Basic System.
