@@ -100,13 +100,13 @@
 4. Change the part type for the HSS.
     
     ~~~
-    $ sudo sfdisk --part-type /dev/sdc 3 21686148-6449-6E6F-744E-656564454649
+    $ sudo sfdisk --part-type /dev/sdX 3 21686148-6449-6E6F-744E-656564454649
     ~~~
 
 5. Write the payload.
     
     ~~~
-    $ sudo dd if=payload.bin of=/dev/sdc3 bs=512 iflag=fullblock oflag=direct conv=fsync status=progress
+    $ sudo dd if=payload.bin of=/dev/sdX3 bs=512 iflag=fullblock oflag=direct conv=fsync status=progress
     ~~~
 6. Exit the `usbdmsc` mode.
 
