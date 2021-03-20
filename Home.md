@@ -9,7 +9,7 @@
 1. Prepare U-Boot source
     
     ~~~
-    $ git pull https://github.com/takayuki-nagata/u-boot.git
+    $ git clone https://github.com/takayuki-nagata/u-boot.git
     $ cd u-boot/
     $ git checkout mpfs-icicle-kit-es.fedora
     ~~~
